@@ -33,5 +33,6 @@ palindrom, Hanoi 3 cakram 7 langkah, 27 di indeks 4, 30 tidak ada.
 Folder `p12` di repository `pt-NPM` berisi `lab_rekursi.cpp`. Lihat Modul Pertemuan 12 bagian E.
 
 ## Deklarasi AI
-
-Tuliskan AI yang digunakan, prompt, dan umpan balik AI
+**AI yang Digunakan:** ChatGPT.
+**Prompt yang Digunakan:** Membantu memahami materi rekursi dalam bahasa C++, memberikan arahan dalam pengerjaan program, serta memeriksa apakah kode dan hasil program sudah berjalan dengan baik.
+**Umpan Balik AI:** ChatGPT membantu memberikan penjelasan mengenai penggunaan rekursi dalam C++ dan cara kerja pemanggilan fungsi secara berulang. Selain itu, AI juga membantu memeriksa kode dan memberikan saran apabila terdapat bagian yang perlu diperbaiki. Setelah pengerjaan selesai, saya mencoba menjalankan program melalui OnlineGDB untuk memastikan program dapat berjalan sesuai dengan yang diharapkan. Dari tugas ini, saya mendapatkan pemahaman lebih tentang penggunaan fungsi rekursif dalam pemrograman C++.
