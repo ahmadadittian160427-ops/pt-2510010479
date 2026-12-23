@@ -318,22 +318,20 @@ void tukarMahasiswa(Mahasiswa& a, Mahasiswa& b) {
 void urutkanMenurun(Mahasiswa daftar[], int jumlah) {
     for (int i = 0; i < jumlah - 1; i++) {
         int tertinggi = indeksTertinggi(daftar, i, jumlah);
-
-        if (tertinggi != i) {
-            tukarMahasiswa(daftar[i], daftar[tertinggi]);
-        }
+        tukarMahasiswa(daftar[i], daftar[tertinggi]);
     }
 }
 
 // TODO 6
 void cetakPeringkat(const Mahasiswa daftar[], int jumlah) {
     cout << "\n=== Peringkat Mahasiswa ===\n";
+
     cout << left << setw(5) << "No"
          << setw(15) << "NPM"
          << setw(20) << "Nama"
          << right << setw(10) << "Nilai"
          << "  " << left << setw(5) << "Huruf"
-         << " Status\n";
+         << "  Status\n";
 
     for (int i = 0; i < jumlah; i++) {
         cout << left << setw(5) << i + 1
