@@ -38,4 +38,6 @@ Folder `p05` di repository `pt-NPM` berisi `sinilai_v04.cpp`. Lihat Modul Pertem
 
 ## Deklarasi AI
 
-Tuliskan AI yang digunakan, prompt, dan umpan balik AI
+AI yang digunakan:ChatGPT.
+Prompt:Meminta bantuan untuk memeriksa dan memperbaiki kode program C++ SiNilai v0.4 agar sesuai dengan ketentuan tugas, terutama penggunaan `do-while`, `for`, dua akumulator, dan rekap kelas.
+Umpan balik AI:AI memberikan saran perbaikan pada bagian perulangan dan akumulator, serta membantu memeriksa hasil perhitungan nilai dan keluaran program. Setelah diperbaiki, program berhasil dijalankan melalui OnlineGDB.
